@@ -1,0 +1,2 @@
+# PLANO-DE-APRENDIZAJE-ARMANDO-EL-CIRCUITO-COMUNICATIVO
+Repositorio para planos de aprendizaje
